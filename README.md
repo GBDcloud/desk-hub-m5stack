@@ -3,6 +3,8 @@
 
 A cozy, pastel-pink desk companion for the **M5Stack Basic** featuring a clean digital clock, a 10-minute countdown timer, and a continuous center-band animation with drifting clouds, blooming flowers, and twinkling stars.
 
+![DeskHub animation preview](asset/preview.gif)
+
 ## Features
 
 * **Pastel & Pink Center Scene:** Three drifting clouds moving at different speeds and heights, five-petal flowers with yellow centers, and twinkling stars pulsing in and out across the display.
@@ -27,5 +29,5 @@ A cozy, pastel-pink desk companion for the **M5Stack Basic** featuring a clean d
 desk-hub-m5stack/
 ├── DeskHub.ino        # Main Arduino sketch
 ├── README.md          # Project documentation
-└── assets/
+└── asset/
     └── preview.gif    # Animated preview of the display
